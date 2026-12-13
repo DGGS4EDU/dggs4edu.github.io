@@ -15,14 +15,14 @@ DGGS4EDU has been funded by the Association of Geographic Information Laboratori
 The work programme combines community networking, open educational resources, and two linked workshops across academic and practitioner venues. Specifically, the initiative will deliver four connected components during the grant period:
 
 - a versioned, community-editable living DGGS research agenda hosted openly with Digital Object Identifier (DOI) registration, addressing spatial analysis validity, interoperability, standardisation gaps, and spatial machine learning on DGGS-indexed data;
-- a modular, openly licensed collection of Python and Julia notebooks and short conceptual units covering hierarchical indexing, aperture systems, grid geometries, and modern geospatial data formats;
-- a cross-sector satellite workshop at an open-source geospatial venue in 2027, bringing AGILE researchers into direct exchange with the developers who maintain core DGGS tooling;
-- a half-day workshop at the AGILE annual conference featuring an invited keynote lecture by Prof. Kevin Sahr (Southern Oregon University, creator of DGGRID) and a panel on DGGS education, standardisation, and tooling.
+- a modular, openly licensed collection of Python and Julia (more languages like R or WASM/JavaScript are welcome external contributions) notebooks and short conceptual units covering hierarchical indexing, aperture/refinement systems, grid geometries, and modern geospatial data formats;
+- a cross-sector satellite workshop(s) at an open-source geospatial venue in 2027, bringing AGILE (and other academic) researchers into direct exchange with the developers who maintain (core) DGGS tooling;
+- a half-day workshop at the AGILE annual conference featuring an invited keynote lecture
 
 All recordings, captioned presentations, workshop summaries, and teaching modules produced in the course of this initiative will be collected openly through this website. A final report documenting outcomes and community participation will also be submitted to the AGILE Council at the end of the funding period.
 
 ## Longer-term vision and getting involved
 
-In the longer term, we intend for the research agenda to outgrow the initial 18-month grant rather than remaining a one-off project report. DGGS4EDU aims to establish durable community infrastructure and provide a shared foundation for subsequent European proposals such as Horizon Europe or COST actions.
+In the longer term, we intend for the research agenda to outgrow the initial 18-month grant rather than remaining a one-off project report. DGGS4EDU aims to establish durable community infrastructure and provide a shared foundation for subsequent funding proposals such as Horizon Europe or COST actions.
 
 AGILE member laboratories, university lecturers, doctoral candidates, and open-source geospatial contributors who are interested in DGGS education or research are warmly invited to get in touch. You can contact the initiative lead, Alexander Kmoch, at `alexander.kmoch@ut.ee` to join the mailing list, suggest curriculum topics, or participate in upcoming workshops.
