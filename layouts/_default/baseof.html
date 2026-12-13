@@ -40,6 +40,9 @@
         <div class="sidebar-links">
           <a href="{{ site.Params.agileUrl }}" target="_blank" rel="noopener noreferrer">AGILE Website ↗</a>
           <a href="{{ site.Params.reproducibleAgileUrl }}" target="_blank" rel="noopener noreferrer">Reproducible AGILE ↗</a>
+          {{- with site.Params.repoUrl }}
+            <a href="{{ . }}" target="_blank" rel="noopener noreferrer">GitHub ↗</a>
+          {{- end }}
           <a href="mailto:{{ site.Params.contactEmail }}">Contact</a>
         </div>
 
