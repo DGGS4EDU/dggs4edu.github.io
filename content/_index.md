@@ -25,4 +25,4 @@ All recordings, captioned presentations, workshop summaries, and teaching module
 
 In the longer term, we intend for the research agenda to outgrow the initial 18-month grant rather than remaining a one-off project report. DGGS4EDU aims to establish durable community infrastructure and provide a shared foundation for subsequent funding proposals such as Horizon Europe or COST actions.
 
-AGILE member laboratories, university lecturers, doctoral candidates, and open-source geospatial contributors who are interested in DGGS education or research are warmly invited to get in touch. You can contact the initiative lead, Alexander Kmoch, at `alexander.kmoch@ut.ee` to join the mailing list, suggest curriculum topics, or participate in upcoming workshops.
+AGILE member laboratories, university lecturers, doctoral candidates, and open-source geospatial contributors who are interested in DGGS education or research are warmly invited to get in touch. You can contact Alexander Kmoch at the [Landscape Geoinformatics Lab](https://landscape-geoinformatics.ut.ee).
