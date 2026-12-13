@@ -2,6 +2,7 @@
 
 Public landing page and materials hub for **DGGS4EDU** (*Discrete Global Grid Systems: Open Education Materials and a Living European Research Agenda*), funded as an [AGILE](https://agile-gi.eu/) initiative (January 2027 – July 2028).
 
+<img src="static/images/dggs4edu-lg.jpeg" alt="DGGS4EDU logo" width="300" />
 
 ## Requirements
 
