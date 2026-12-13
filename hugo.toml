@@ -6,13 +6,11 @@ title = "DGGS4EDU"
 
 [params]
   subtitle = "AGILE Initiative on Discrete Global Grid Systems"
-  description = "Discrete Global Grid Systems: Open Education Materials and a Living European Research Agenda. An AGILE-funded initiative (January 2027 – July 2028)."
+  description = "Discrete Global Grid Systems: Open Education Materials and a Living European Research Agenda. An AGILE initiative (January 2027 – July 2028)."
   agileUrl = "https://agile-gi.eu/"
   reproducibleAgileUrl = "https://reproducible-agile.github.io/"
   repoUrl = "https://github.com/DGGS4EDU/dggs4edu.github.io"
   contactEmail = "alexander.kmoch@ut.ee"
-  timeline = "January 2027 – July 2028"
-  funding = "AGILE Initiative (€4,500)"
 
 [menus]
   [[menus.main]]

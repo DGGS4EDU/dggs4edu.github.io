@@ -1,6 +1,5 @@
 {{ define "main" }}
   <header class="page-header">
-    <span class="initiative-badge">{{ site.Params.funding }} · {{ site.Params.timeline }}</span>
     <h1>{{ .Title }}</h1>
     {{- with .Params.lead }}
       <p class="lead">{{ . }}</p>
@@ -45,7 +44,7 @@
     <section class="hub-card">
       <div>
         <h3><a href="{{ "research-agenda/" | relURL }}">Research Agenda</a></h3>
-        <p>Community-editable living document on DGGS spatial analysis, interoperability, standardisation gaps, and spatial machine learning.</p>
+        <p>Living open document on DGGS spatial analysis, interoperability, standardisation gaps, and spatial machine learning.</p>
       </div>
       <a class="hub-card-link" href="{{ "research-agenda/" | relURL }}">Explore agenda →</a>
     </section>
@@ -53,7 +52,7 @@
     <section class="hub-card">
       <div>
         <h3><a href="{{ "materials/" | relURL }}">Teaching Materials</a></h3>
-        <p>Modular, openly licensed Python and Julia notebooks and short conceptual units for AGILE member labs and doctoral researchers.</p>
+        <p>Modular, openly licensed notebooks and short conceptual units for AGILE member labs and doctoral researchers.</p>
       </div>
       <a class="hub-card-link" href="{{ "materials/" | relURL }}">Browse modules →</a>
     </section>
@@ -61,7 +60,7 @@
     <section class="hub-card">
       <div>
         <h3><a href="{{ "workshops/" | relURL }}">Workshops</a></h3>
-        <p>Two linked venues bridging academic GIScience at AGILE and open-source geospatial practitioners, with invited keynote by Prof. Kevin Sahr.</p>
+        <p>Linked events bridging academic GIScience at AGILE and open-source geospatial practitioners, with invited keynote speakers.</p>
       </div>
       <a class="hub-card-link" href="{{ "workshops/" | relURL }}">View workshop plan →</a>
     </section>

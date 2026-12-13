@@ -1,6 +1,6 @@
 ---
 title: "About & Team"
-lead: "Project team, invited keynote, institutional context, and contact details for DGGS4EDU."
+lead: "Project team, institutional context, contact details for DGGS4EDU."
 description: "Information about the organisers, funding, and institutional setting of the AGILE DGGS4EDU initiative."
 ---
 

@@ -1,7 +1,7 @@
 ---
 title: "Workshops"
-lead: "Two linked events connecting European GIScience researchers with open-source geospatial tool builders."
-description: "Cross-sector workshop plan for DGGS4EDU at an open-source geospatial venue and the AGILE annual conference."
+lead: "Linked events connecting European GIScience researchers with open-source geospatial tool builders."
+description: "Cross-sector workshops for DGGS4EDU at an open-source geospatial venues and the AGILE annual conferences."
 ---
 
 ## Cross-sector workshop model

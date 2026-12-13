@@ -1,6 +1,6 @@
 ---
 title: "Teaching Materials"
-lead: "Modular, openly licensed Python and Julia notebooks and conceptual units for university curricula and self-study."
+lead: "Modular, openly licensed interactive notebooks and conceptual units for university curricula and self-study."
 description: "Openly licensed DGGS teaching modules and notebooks planned under the AGILE DGGS4EDU initiative."
 ---
 
