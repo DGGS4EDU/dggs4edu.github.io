@@ -6,9 +6,9 @@ description: "Cross-sector workshop plan for DGGS4EDU at an open-source geospati
 
 ## Cross-sector workshop model
 
-Sustainable adoption of Discrete Global Grid Systems (DGGS) depends equally on methodological rigour in GIScience and on the practical tooling maintained by the open-source geospatial community. Because software developers and end users rarely attend academic conferences such as AGILE, DGGS4EDU deliberately organises two linked workshops across complementary venues during 2027 and 2028.
+Sustainable adoption of Discrete Global Grid Systems (DGGS) depends equally on methodological rigour in GIScience and on the practical tooling maintained by the open-source geospatial community. Because software developers and end users rarely attend academic conferences such as AGILE, DGGS4EDU deliberately organises workshops across complementary venues during 2027 and 2028.
 
-Insights from tool builders and practitioners gathered at the first event will feed directly into the draft research agenda presented and debated at the AGILE conference workshop. Where feasible, hybrid streaming, recordings, captions, and presentation slides will be published openly through this hub after each event.
+Insights from tool builders and practitioners etc. gathered at the events will feed directly into the draft research agenda presented and debated at the AGILE conference workshop. Where feasible, hybrid streaming, recordings, captions, and presentation slides will be published openly through this hub after each event.
 
 ## Open-source geospatial venue workshop (2027, TBC)
 
