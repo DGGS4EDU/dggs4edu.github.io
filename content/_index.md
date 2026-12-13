@@ -23,6 +23,6 @@ All recordings, captioned presentations, workshop summaries, and teaching module
 
 ## Longer-term vision and getting involved
 
-In the longer term, we intend for the research agenda to outgrow the initial 18-month grant rather than remaining a one-off project report. Following the trajectory of [Reproducible Research @ AGILE](https://reproducible-agile.github.io/), which began as a modest initiative and matured into a permanent structural programme within the association, DGGS4EDU aims to establish durable community infrastructure and provide a shared foundation for subsequent European proposals such as Horizon Europe or COST actions.
+In the longer term, we intend for the research agenda to outgrow the initial 18-month grant rather than remaining a one-off project report. DGGS4EDU aims to establish durable community infrastructure and provide a shared foundation for subsequent European proposals such as Horizon Europe or COST actions.
 
 AGILE member laboratories, university lecturers, doctoral candidates, and open-source geospatial contributors who are interested in DGGS education or research are warmly invited to get in touch. You can contact the initiative lead, Alexander Kmoch, at `alexander.kmoch@ut.ee` to join the mailing list, suggest curriculum topics, or participate in upcoming workshops.

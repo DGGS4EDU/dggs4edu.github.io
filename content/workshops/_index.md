@@ -12,12 +12,12 @@ Insights from tool builders and practitioners etc. gathered at the events will f
 
 ## Open-source geospatial venue workshop (2027, TBC)
 
-The first workshop is planned as a practitioner-facing satellite session at an open-source geospatial event in 2027, such as FOSS4G 2027 in Bristol, a regional FOSS4G Europe meeting, or an OSGeo and OGC code-sprint. Exact venue and dates remain to be confirmed once conference schedules are finalised.
+The first type of workshop is planned as a practitioner-facing satellite session at an open-source geospatial event in 2027, such as FOSS4G 2027 in Bristol, a regional FOSS4G Europe meeting, or an OSGeo and OGC code-sprint. Exact venue and dates remain to be confirmed once conference schedules are finalised.
 
-This session will bring AGILE researchers into direct conversation with developers working across DGGS libraries, GDAL, GeoParquet, Zarr, and related cloud-native geospatial tools. Discussions will focus on implementation bottlenecks, interoperability pain points, and educational needs observed in applied settings.
+This session aims to open direct conversation channels between AGILE researchers and developers working across DGGS libraries, GDAL, GeoParquet, Zarr, and related cloud-native geospatial tools. Discussions will focus on implementation bottlenecks, interoperability pain points, and educational needs observed in applied settings.
 
 ## AGILE annual conference workshop and keynote (2027/2028, TBC)
 
-The second event will be a half-day workshop held at the AGILE annual conference (either AGILE 2027 in Lund, Sweden, or AGILE 2028, pending confirmation of the hosting edition). The programme will present the draft living DGGS research agenda to the AGILE community and gather feedback from GIScience researchers and university educators.
+The second type of event will be a half-day workshop held at the AGILE annual conference (i.e. AGILE 2027 in Lund, Sweden, and AGILE 2028, pending confirmation of workshop acceptance). The programme will present the draft living DGGS research agenda to the AGILE community and gather feedback from GIScience researchers and university educators.
 
-Prof. Kevin Sahr (Southern Oregon University, creator of DGGRID and co-author of the OGC DGGS Abstract Specification) is invited as external keynote speaker. Alongside the keynote lecture, a panel discussion will link the integration of DGGS into geospatial curricula with standardisation history and current open-source tooling practice.
+Alongside an invited keynote lecture from a distinguished DGGS researcher in the field, a panel discussion will link the integration of DGGS into geospatial curricula with standardisation history and current open-source tooling practice.
