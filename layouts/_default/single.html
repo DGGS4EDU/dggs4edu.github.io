@@ -1,0 +1,24 @@
+{{ define "main" }}
+  <header class="page-header">
+    {{- with .Parent }}
+      {{- if not .IsHome }}
+        <div class="breadcrumb">
+          <a href="{{ .RelPermalink }}">← {{ .Title }}</a>
+        </div>
+      {{- end }}
+    {{- end }}
+    <h1>{{ .Title }}</h1>
+    {{- with .Date }}
+      {{- if not .IsZero }}
+        <p class="page-list-meta">{{ .Format "2 January 2006" }}</p>
+      {{- end }}
+    {{- end }}
+    {{- with .Params.lead }}
+      <p class="lead">{{ . }}</p>
+    {{- end }}
+  </header>
+
+  <article class="prose">
+    {{ .Content }}
+  </article>
+{{ end }}

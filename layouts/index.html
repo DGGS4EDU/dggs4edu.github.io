@@ -1,0 +1,69 @@
+{{ define "main" }}
+  <header class="page-header">
+    <span class="initiative-badge">{{ site.Params.funding }} · {{ site.Params.timeline }}</span>
+    <h1>{{ .Title }}</h1>
+    {{- with .Params.lead }}
+      <p class="lead">{{ . }}</p>
+    {{- end }}
+  </header>
+
+  {{- with site.Data.facts.statusNote }}
+    <aside class="callout" aria-label="Initiative status">
+      <p class="callout-title">Initiative status</p>
+      <p>{{ . }}</p>
+    </aside>
+  {{- end }}
+
+  <article class="prose">
+    {{ .Content }}
+  </article>
+
+  {{- with site.Data.facts.items }}
+    <h2>Initiative at a glance</h2>
+    <div class="table-wrap">
+      <table class="fact-table">
+        <tbody>
+          {{- range . }}
+            <tr>
+              <th scope="row">{{ .label }}</th>
+              <td>
+                {{- if .url -}}
+                  <a href="{{ .url }}" target="_blank" rel="noopener noreferrer">{{ .value }}</a>
+                {{- else -}}
+                  {{ .value }}
+                {{- end -}}
+              </td>
+            </tr>
+          {{- end }}
+        </tbody>
+      </table>
+    </div>
+  {{- end }}
+
+  <h2>Collation hub</h2>
+  <div class="hub-grid">
+    <section class="hub-card">
+      <div>
+        <h3><a href="{{ "research-agenda/" | relURL }}">Research Agenda</a></h3>
+        <p>Community-editable living document on DGGS spatial analysis, interoperability, standardisation gaps, and spatial machine learning.</p>
+      </div>
+      <a class="hub-card-link" href="{{ "research-agenda/" | relURL }}">Explore agenda →</a>
+    </section>
+
+    <section class="hub-card">
+      <div>
+        <h3><a href="{{ "materials/" | relURL }}">Teaching Materials</a></h3>
+        <p>Modular, openly licensed Python and Julia notebooks and short conceptual units for AGILE member labs and doctoral researchers.</p>
+      </div>
+      <a class="hub-card-link" href="{{ "materials/" | relURL }}">Browse modules →</a>
+    </section>
+
+    <section class="hub-card">
+      <div>
+        <h3><a href="{{ "workshops/" | relURL }}">Workshops</a></h3>
+        <p>Two linked venues bridging academic GIScience at AGILE and open-source geospatial practitioners, with invited keynote by Prof. Kevin Sahr.</p>
+      </div>
+      <a class="hub-card-link" href="{{ "workshops/" | relURL }}">View workshop plan →</a>
+    </section>
+  </div>
+{{ end }}

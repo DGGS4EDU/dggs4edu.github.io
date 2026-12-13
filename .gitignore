@@ -1,0 +1,13 @@
+# Private proposal, contract, and draft notes
+misc/
+
+# Hugo build outputs and caches
+public/
+resources/_gen/
+.hugo_build.lock
+
+# OS and editor metadata
+.DS_Store
+Thumbs.db
+*~
+*.swp

@@ -1,0 +1,47 @@
+# Adjust baseURL to match your target GitHub Pages org/repo or custom domain
+# (e.g. "https://<org>.github.io/<repo>/" for project pages).
+baseURL = "https://dggs4edu.github.io/"
+languageCode = "en-gb"
+title = "DGGS4EDU"
+
+[params]
+  subtitle = "AGILE Initiative on Discrete Global Grid Systems"
+  description = "Discrete Global Grid Systems: Open Education Materials and a Living European Research Agenda. An AGILE-funded initiative (January 2027 – July 2028)."
+  agileUrl = "https://agile-gi.eu/"
+  reproducibleAgileUrl = "https://reproducible-agile.github.io/"
+  # Placeholder GitHub organisation/repository URL; update once created.
+  repoUrl = "https://github.com/agile-dggs4edu"
+  contactEmail = "alexander.kmoch@ut.ee"
+  timeline = "January 2027 – July 2028"
+  funding = "AGILE Initiative (€4,500)"
+
+[menus]
+  [[menus.main]]
+    name = "Home"
+    pageRef = "/"
+    weight = 10
+
+  [[menus.main]]
+    name = "Research Agenda"
+    pageRef = "/research-agenda/"
+    weight = 20
+
+  [[menus.main]]
+    name = "Teaching Materials"
+    pageRef = "/materials/"
+    weight = 30
+
+  [[menus.main]]
+    name = "Workshops"
+    pageRef = "/workshops/"
+    weight = 40
+
+  [[menus.main]]
+    name = "About & Team"
+    pageRef = "/about/"
+    weight = 50
+
+[markup]
+  [markup.goldmark]
+    [markup.goldmark.renderer]
+      unsafe = false

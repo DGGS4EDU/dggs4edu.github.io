@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>{{ if .IsHome }}{{ site.Title }} — {{ site.Params.subtitle }}{{ else }}{{ .Title }} | {{ site.Title }}{{ end }}</title>
+  <meta name="description" content="{{ with .Description }}{{ . }}{{ else }}{{ site.Params.description }}{{ end }}">
+  <link rel="icon" type="image/svg+xml" href="{{ "images/favicon.svg" | relURL }}">
+  {{- $css := resources.Get "css/style.css" | minify | fingerprint }}
+  <link rel="stylesheet" href="{{ $css.RelPermalink }}" integrity="{{ $css.Data.Integrity }}">
+</head>
+<body>
+  <aside class="sidebar" aria-label="Site navigation">
+    <div class="sidebar-inner">
+      <div class="sidebar-top">
+        <div class="sidebar-brand">
+          <a href="{{ site.Home.RelPermalink }}" aria-label="{{ site.Title }} home">
+            <img class="sidebar-logo" src="{{ "images/dggs4edu-mark.svg" | relURL }}" alt="" width="52" height="52">
+          </a>
+          <div>
+            <p class="sidebar-title"><a href="{{ site.Home.RelPermalink }}">{{ site.Title }}</a></p>
+            <p class="sidebar-tagline">{{ site.Params.subtitle }}<br>{{ site.Params.timeline }}</p>
+          </div>
+        </div>
+
+        <nav class="sidebar-nav" aria-label="Primary">
+          <ul>
+            {{- $current := . }}
+            {{- range site.Menus.main }}
+              {{- $isActive := or ($current.IsMenuCurrent "main" .) ($current.HasMenuCurrent "main" .) (eq $current.RelPermalink .URL) }}
+              <li>
+                <a href="{{ .URL | relURL }}"{{ if $isActive }} class="active" aria-current="page"{{ end }}>{{ .Name }}</a>
+              </li>
+            {{- end }}
+          </ul>
+        </nav>
+      </div>
+
+      <div class="sidebar-bottom">
+        <div class="sidebar-links">
+          <a href="{{ site.Params.agileUrl }}" target="_blank" rel="noopener noreferrer">AGILE Website ↗</a>
+          <a href="{{ site.Params.reproducibleAgileUrl }}" target="_blank" rel="noopener noreferrer">Reproducible AGILE ↗</a>
+          <a href="mailto:{{ site.Params.contactEmail }}">Contact</a>
+        </div>
+
+        <footer class="sidebar-footer">
+          <p>Supported by <a href="{{ site.Params.agileUrl }}" target="_blank" rel="noopener noreferrer">AGILE</a></p>
+          <p>Content licensed under <a href="https://creativecommons.org/licenses/by/4.0/" target="_blank" rel="noopener noreferrer">CC BY 4.0</a> unless noted otherwise.</p>
+        </footer>
+      </div>
+    </div>
+  </aside>
+
+  <main class="content">
+    <div class="content-inner">
+      {{- block "main" . }}{{ end }}
+      <footer class="page-footer">
+        DGGS4EDU AGILE Initiative ({{ site.Params.timeline }}) · Hosted by the Landscape Geoinformatics Lab, University of Tartu.
+      </footer>
+    </div>
+  </main>
+</body>
+</html>

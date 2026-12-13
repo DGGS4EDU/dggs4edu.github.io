@@ -1,0 +1,13 @@
+members:
+  - name: "Assoc. Prof. Alexander Kmoch"
+    role: "Initiative lead"
+    affiliation: "Landscape Geoinformatics Lab, University of Tartu, Estonia"
+  - name: "Assoc. Prof. Simon Scheider"
+    role: "Co-investigator (AGILE member)"
+    affiliation: "Department of Human Geography and Spatial Planning, Utrecht University, Netherlands"
+  - name: "Assist. Prof. Luís Moreira de Sousa"
+    role: "Co-investigator"
+    affiliation: "Computer Science Department, Instituto Superior Técnico, University of Lisbon, Portugal"
+  - name: "Prof. Kevin Sahr"
+    role: "Invited external keynote speaker"
+    affiliation: "Southern Oregon University, USA (creator of DGGRID and co-author of the OGC DGGS Abstract Specification)"

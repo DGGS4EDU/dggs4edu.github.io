@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 96 96" width="96" height="96" role="img" aria-label="DGGS4EDU hexagonal grid emblem">
+  <g fill="none" stroke="#ffffff" stroke-width="3.2" stroke-linejoin="round">
+    <!-- Centre hexagon -->
+    <polygon points="48,34 60,41 60,55 48,62 36,55 36,41" fill="rgba(255,255,255,0.14)"/>
+    <!-- Top -->
+    <polygon points="48,6 60,13 60,27 48,34 36,27 36,13"/>
+    <!-- Top-right -->
+    <polygon points="72,20 84,27 84,41 72,48 60,41 60,27"/>
+    <!-- Bottom-right -->
+    <polygon points="72,48 84,55 84,69 72,76 60,69 60,55"/>
+    <!-- Bottom -->
+    <polygon points="48,62 60,69 60,83 48,90 36,83 36,69"/>
+    <!-- Bottom-left -->
+    <polygon points="24,48 36,55 36,69 24,76 12,69 12,55"/>
+    <!-- Top-left -->
+    <polygon points="24,20 36,27 36,41 24,48 12,41 12,27"/>
+  </g>
+</svg>

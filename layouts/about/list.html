@@ -1,0 +1,47 @@
+{{ define "main" }}
+  <header class="page-header">
+    <h1>{{ .Title }}</h1>
+    {{- with .Params.lead }}
+      <p class="lead">{{ . }}</p>
+    {{- end }}
+  </header>
+
+  <article class="prose">
+    {{ .Content }}
+  </article>
+
+  {{- with site.Data.team.members }}
+    <h2>Core organisers and invited keynote</h2>
+    <div class="table-wrap">
+      <table>
+        <thead>
+          <tr>
+            <th scope="col">Name</th>
+            <th scope="col">Role</th>
+            <th scope="col">Affiliation</th>
+          </tr>
+        </thead>
+        <tbody>
+          {{- range . }}
+            <tr>
+              <td><strong>{{ .name }}</strong></td>
+              <td>{{ .role }}</td>
+              <td>{{ .affiliation }}</td>
+            </tr>
+          {{- end }}
+        </tbody>
+      </table>
+    </div>
+  {{- end }}
+
+  {{- if .Pages }}
+    <h2>Additional notes</h2>
+    <ul class="page-list">
+      {{- range .Pages }}
+        <li class="page-list-item">
+          <a class="page-list-title" href="{{ .RelPermalink }}">{{ .Title }}</a>
+        </li>
+      {{- end }}
+    </ul>
+  {{- end }}
+{{ end }}
